@@ -3,6 +3,7 @@ from dash import Dash, html, dcc, Input, Output
 import dash_bootstrap_components as dbc
 
 app = Dash(__name__, external_stylesheets=[dbc.themes.SOLAR])
+server = app.server
 
 app.layout = dbc.Container([
     html.H2("Text Input Example"),
@@ -25,5 +26,5 @@ def update_text(el_texto):
 
 if __name__ == '__main__':
     app.run(debug=True)
-    server = app.server
+
 
